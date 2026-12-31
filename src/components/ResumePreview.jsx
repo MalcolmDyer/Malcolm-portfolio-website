@@ -1,4 +1,4 @@
-const resumeUrl = '/resume.pdf';
+const resumeUrl = '/Resume.pdf';
 const resumeImages = ['/resume.png'];
 
 export function ResumePreview() {
